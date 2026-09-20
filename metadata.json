@@ -1,0 +1,6 @@
+{
+  "name": "StudyAI - Student AI Study Assistant",
+  "description": "Transform complex study materials into short notes, key points, simple explanations, revision sheets, and practice quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
